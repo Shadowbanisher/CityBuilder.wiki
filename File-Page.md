@@ -2,12 +2,12 @@
 
 ***
 
-* -Added Main menu
-* -Added Test Scene
-* -2 buildings
-* -4 speeds
-* -fluid camera motion
-* -side rotation
-* -basic UI
+* Added Main menu
+* Added Test Scene
+* 2 buildings
+* 4 speeds
+* fluid camera motion
+* side rotation
+* basic UI
 
 ***
